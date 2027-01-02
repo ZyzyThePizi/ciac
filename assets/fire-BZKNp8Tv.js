@@ -1,0 +1,1 @@
+var e=`/ciac/assets/fire-Do6D1B7W.webp`;export{e as t};

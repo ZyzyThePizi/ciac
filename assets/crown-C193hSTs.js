@@ -1,0 +1,1 @@
+var e=`/ciac/assets/centre-fo_bCcNE.webp`,t=`/ciac/assets/crown-CE58RNhi.webp`;export{e as n,t};
